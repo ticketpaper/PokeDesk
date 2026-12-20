@@ -2,6 +2,8 @@
 
 <p align="center"><b>A tiny Pokémon that lives on your Mac desktop.</b></p>
 
+<p align="center">🤖 This app was developed with AI (<a href="https://claude.com/claude-code">Claude Code</a>).</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-blue?style=flat-square" alt="Universal">

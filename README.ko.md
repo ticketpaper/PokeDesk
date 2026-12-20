@@ -2,6 +2,8 @@
 
 <p align="center"><b>맥 바탕화면에 사는 작은 포켓몬</b></p>
 
+<p align="center">🤖 이 앱은 AI(<a href="https://claude.com/claude-code">Claude Code</a>)로 개발했습니다.</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-blue?style=flat-square" alt="Universal">
