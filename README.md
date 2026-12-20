@@ -1,6 +1,6 @@
 <p align="center"><img src="images/banner.gif" alt="PokéDesk" width="800"></p>
 
-<p align="center"><b>Pokémon drop by your Mac desktop. Say hi, and you are friends.</b></p>
+<p align="center"><b>Pokémon drop by your desktop. Say hi, and you are friends.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
@@ -14,7 +14,7 @@
 
 <p align="center"><img src="images/visit.gif" width="760" alt="A visitor arrives on the desktop and becomes a friend"></p>
 
-While you use your Mac, Pokémon sometimes drop by your desktop. Click to say hi and they become your friends, living together in a forest village. Bring anyone you like back out to your desktop whenever you want.
+While you use your computer, Pokémon sometimes drop by. Click to say hi and they become your friends, living together in a forest village. Bring anyone you like back out to your desktop whenever you want.
 
 Your first friend is a starter from generations 1–9. The time of day, the season and the app you are using change who tends to visit.
 
@@ -47,7 +47,7 @@ Just right-click your friend. Friends find the stones and items they need while 
 
 ### Visit the forest village
 
-This is where your friends live. Day and night follow your Mac's clock.
+This is where your friends live. Day and night follow the real time.
 
 <p align="center"><img src="images/village.gif" width="640" alt="Forest village"></p>
 
@@ -72,7 +72,7 @@ Only the spot where the Pokémon is catches clicks; everything else passes strai
 </details>
 
 <details>
-<summary><b>Does it slow down my Mac or drain the battery?</b></summary>
+<summary><b>Does it slow down my computer or drain the battery?</b></summary>
 <br>
 It is built to stay running all day. When the Pokémon is resting it redraws only as often as needed, and it stops completely while the screen is locked or the display is off. Each Pokémon's sprites are decoded once and reused.
 </details>
@@ -92,7 +92,7 @@ Pokémon and forms marked <b>Soon</b> have no walking sprite yet in PMD Sprite C
 <details>
 <summary><b>Where do the sprites and Pokédex data come from?</b></summary>
 <br>
-Pokémon sprites, Pokédex data and cries are not bundled with the app. They are downloaded at runtime from the sources listed below and cached on your Mac. Small item icons are included in the app.
+Pokémon sprites, Pokédex data and cries are not bundled with the app. They are downloaded at runtime from the sources listed below and cached on your computer. Small item icons are included in the app.
 </details>
 
 ## Credits
