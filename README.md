@@ -41,7 +41,7 @@ Your friend follows the cursor or roams on its own, and naps when it gets sleepy
 
 ### Mega Evolution, Gigantamax and form changes
 
-Right-click your friend for Mega Evolution, Gigantamax and form changes. Friends find the stones and items they need while you spend time together.
+Just right-click your friend. Friends find the stones and items they need while you spend time together.
 
 <p align="center"><img src="images/forms.gif" width="640" alt="Friends transforming"></p>
 
