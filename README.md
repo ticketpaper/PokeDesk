@@ -39,7 +39,7 @@ Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. An internet conn
 
 Your friend follows the cursor or roams on its own, and naps when it gets sleepy. You can also pick it up and throw it.
 
-### Transform
+### Mega Evolution, Gigantamax and form changes
 
 Right-click your friend for Mega Evolution, Gigantamax and form changes. Friends find the stones and items they need while you spend time together.
 
