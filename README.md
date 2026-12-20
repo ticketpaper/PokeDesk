@@ -1,8 +1,6 @@
-<p align="center"><img src="images/banner.gif" alt="PokeDesk" width="800"></p>
+<p align="center"><img src="images/banner.gif" alt="PokéDesk" width="800"></p>
 
-<p align="center"><b>A tiny Pokémon that lives on your Mac desktop.</b></p>
-
-<p align="center">🤖 This app was developed with AI (<a href="https://claude.com/claude-code">Claude Code</a>).</p>
+<p align="center"><b>Pokémon drop by your Mac desktop. Say hi, and you are friends.</b></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
@@ -12,7 +10,13 @@
   <img src="https://img.shields.io/badge/license-non--commercial-lightgrey?style=flat-square" alt="Non-commercial">
 </p>
 
-<p align="center"><b>English</b> | <a href="README.ko.md">한국어</a></p>
+<p align="center"><b>English</b> | <a href="README.ko.md">한국어</a> | <a href="README.ja.md">日本語</a></p>
+
+<p align="center"><img src="images/visit.gif" width="760" alt="A visitor arrives on the desktop and becomes a friend"></p>
+
+While you use your Mac, Pokémon sometimes drop by your desktop. Click to say hi and they become your friends, living together in a forest village. Bring anyone you like back out to your desktop whenever you want.
+
+Your first friend is a starter from generations 1–9. The time of day, the season and the app you are using change who tends to visit.
 
 ## Install
 
@@ -29,44 +33,42 @@ brew uninstall --cask pokedesk
 
 Requires macOS 14 (Sonoma) or later, on Apple Silicon or Intel. An internet connection is needed the first time each Pokémon appears; after that it is cached.
 
-## Features
+## What you can do
 
-- 🐾 **Roams your desktop**: follows your cursor, or wanders around on its own and falls asleep
-- 🤾 **Pick it up**: click for a reaction, or drag it and throw it across the screen
-- 📕 **DS-style Pokédex** in the menu bar: choose any Pokémon, with shiny, forms and gender
-- 🎲 **Random mode**: a new Pokémon shows up every so often (optionally only your favorites)
-- 🔊 Cries and shiny sparkles, multi-monitor support, launch at login, one-click hide for presentations
+### Hang out on your desktop
 
-The app UI is in Korean.
+Your friend follows the cursor or roams on its own, and naps when it gets sleepy. You can also pick it up and throw it.
 
-## Gallery
+### Transform
 
-#### 📕 Pokédex in the menu bar
+Right-click your friend for Mega Evolution, Gigantamax and form changes. Friends find the stones and items they need while you spend time together.
 
-> 🎬 GIF coming soon
-<!-- <img src="images/dex.gif" width="600" alt="Pokédex"> -->
+<p align="center"><img src="images/forms.gif" width="640" alt="Friends transforming"></p>
 
-#### 🤾 Pick it up and throw it
+### Visit the forest village
 
-> 🎬 GIF coming soon
-<!-- <img src="images/throw.gif" width="600" alt="Throw"> -->
+This is where your friends live. Day and night follow your Mac's clock.
 
-#### ✨ A shiny appears
+<p align="center"><img src="images/village.gif" width="640" alt="Forest village"></p>
 
-> 🎬 GIF coming soon
-<!-- <img src="images/shiny.gif" width="600" alt="Shiny"> -->
+### Fill your Pokédex
 
-#### 💤 Nap time
+Everyone you befriend is recorded. Spend enough time together and they evolve.
 
-> 🎬 GIF coming soon
-<!-- <img src="images/sleep.gif" width="600" alt="Sleep"> -->
+<p align="center"><img src="images/dex.png" width="640" alt="Pokédex"></p>
+
+### And more
+
+- English, 한국어, 日本語
+- In-app updates
+- Multi-monitor support and launch at login
 
 ## FAQ
 
 <details>
 <summary><b>Will it get in the way of my clicks?</b></summary>
 <br>
-Only the Pokémon's visible pixels catch clicks; everything else passes straight through to the apps underneath. In wander mode, it steps aside if your cursor lingers next to it. You can turn interaction off entirely in Settings, or right-click the menu bar icon and choose <b>Hide pet</b> while presenting or screen sharing.
+Only the spot where the Pokémon is catches clicks; everything else passes straight through to the apps underneath. If you rest the cursor on it for two seconds without clicking, it steps aside. Turn off <b>Petting</b> in Settings to let clicks pass through it, or right-click the menu bar icon and choose <b>Let it rest</b> while presenting or screen sharing.
 </details>
 
 <details>
@@ -78,19 +80,19 @@ It is built to stay running all day. When the Pokémon is resting it redraws onl
 <details>
 <summary><b>macOS says the app is from an unidentified developer.</b></summary>
 <br>
-PokeDesk is a free hobby project and is not signed with an Apple Developer ID. Installing with Homebrew (above) takes care of this for you.
+PokéDesk is a free hobby project and is not signed with an Apple Developer ID. Installing with Homebrew (above) takes care of this for you.
 </details>
 
 <details>
-<summary><b>Some Pokémon are grayed out.</b></summary>
+<summary><b>Some Pokémon are marked "Soon".</b></summary>
 <br>
-Their sprites have not been drawn yet in PMD Sprite Collab, a volunteer project that adds new sprites every week. PokeDesk checks for new sprites automatically.
+Pokémon and forms marked <b>Soon</b> have no walking sprite yet in PMD Sprite Collab, a volunteer project that keeps adding new ones.
 </details>
 
 <details>
 <summary><b>Where do the sprites and Pokédex data come from?</b></summary>
 <br>
-They are not bundled with the app. They are downloaded at runtime from the sources listed below and cached on your Mac.
+Pokémon sprites, Pokédex data and cries are not bundled with the app. They are downloaded at runtime from the sources listed below and cached on your Mac. Small item icons are included in the app.
 </details>
 
 ## Credits
@@ -98,11 +100,16 @@ They are not bundled with the app. They are downloaded at runtime from the sourc
 - Character sprites: [PMD Sprite Collab](https://github.com/PMDCollab/SpriteCollab) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)) — thanks to every sprite artist
 - Pokédex data and sprites: [PokéAPI](https://pokeapi.co)
 - Cries: [Pokémon Showdown](https://play.pokemonshowdown.com)
+- Forest village art: made with generative AI (PixelLab)
 - Font: [Galmuri](https://github.com/quiple/galmuri) (SIL Open Font License 1.1)
 
 ## License / Notice
 
-- PokeDesk is a non-commercial fan project. It is not affiliated with, endorsed, sponsored, or approved by Nintendo, Creatures Inc., GAME FREAK Inc. or The Pokémon Company.
+- PokéDesk is a non-commercial fan project. It is not affiliated with, endorsed, sponsored, or approved by Nintendo, Creatures Inc., GAME FREAK Inc. or The Pokémon Company.
 - Pokémon and all related names and characters are © and ™ Nintendo / Creatures Inc. / GAME FREAK Inc. / The Pokémon Company.
 - Free for personal use and sharing only. It may not be sold or used commercially.
 - It will be taken down promptly at the request of any rights holder.
+
+---
+
+<p align="center">This app was developed with AI (<a href="https://claude.com/claude-code">Claude Code</a>).</p>
