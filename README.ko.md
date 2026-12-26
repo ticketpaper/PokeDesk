@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-blue?style=flat-square" alt="Universal">
   <img src="https://img.shields.io/badge/Homebrew-cask-FBB040?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew">
-  <img src="https://img.shields.io/badge/version-1.2-brightgreen?style=flat-square" alt="Version 1.2">
+  <img src="https://img.shields.io/badge/version-1.2.2-brightgreen?style=flat-square" alt="Version 1.2.2">
   <img src="https://img.shields.io/badge/license-non--commercial-lightgrey?style=flat-square" alt="Non-commercial">
 </p>
 
@@ -47,9 +47,9 @@ macOS 14 (Sonoma) 이상, Apple Silicon과 Intel 모두 지원합니다. 포켓�
 
 ### 숲 마을 구경하기
 
-친구들이 모여 사는 곳입니다. 실제 시간에 맞춰 낮과 밤이 바뀝니다.
+친구들이 모여 사는 곳입니다. 실제 시간에 맞춰 낮과 밤이 바뀌고, 봄·여름·가을·겨울마다 풍경이 달라집니다. 비나 눈이 오기도 합니다.
 
-<p align="center"><img src="images/village-ko.gif" width="640" alt="숲 마을"></p>
+<p align="center"><img src="images/village.gif" width="640" alt="숲 마을의 봄, 여름, 가을, 겨울"></p>
 
 ### 도감 채우기
 
@@ -95,12 +95,19 @@ PokéDesk는 무료 개인 프로젝트라 Apple 개발자 서명이 없습니�
 포켓몬 스프라이트, 도감 정보, 울음소리는 앱에 포함되어 있지 않으며, 실행 중에 아래 출처에서 내려받아 컴퓨터에 저장해 둡니다. 작은 도구 아이콘은 앱에 들어 있습니다.
 </details>
 
+<details>
+<summary><b>마을 날씨는 어떻게 정해지나요?</b></summary>
+<br>
+컴퓨터 시간대의 대표 도시 날씨를 <a href="https://open-meteo.com">Open-Meteo</a>에서 받아 옵니다. 위치 권한은 쓰지 않고, 그 도시의 대략적인 좌표만 보냅니다. 설정에서 <b>실제 날씨</b>를 끄면 좌표를 보내지 않고 앱이 날씨를 정합니다.
+</details>
+
 ## 크레딧
 
 - 캐릭터 스프라이트: [PMD Sprite Collab](https://github.com/PMDCollab/SpriteCollab) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)) — 모든 스프라이트 제작자분들께 감사드립니다.
 - 도감 정보 · 도트: [PokéAPI](https://pokeapi.co)
 - 울음소리: [Pokémon Showdown](https://play.pokemonshowdown.com)
-- 숲 마을 그림: 생성형 AI(PixelLab)로 제작
+- 숲 마을 그림: 생성형 AI(PixelLab)와 AI가 만든 Blender 3D 모델로 제작
+- 날씨: [Open-Meteo.com](https://open-meteo.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - 폰트: [Galmuri](https://github.com/quiple/galmuri) (SIL Open Font License 1.1)
 
 ## 라이선스 / 고지

@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-blue?style=flat-square" alt="Universal">
   <img src="https://img.shields.io/badge/Homebrew-cask-FBB040?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew">
-  <img src="https://img.shields.io/badge/version-1.2-brightgreen?style=flat-square" alt="Version 1.2">
+  <img src="https://img.shields.io/badge/version-1.2.2-brightgreen?style=flat-square" alt="Version 1.2.2">
   <img src="https://img.shields.io/badge/license-non--commercial-lightgrey?style=flat-square" alt="Non-commercial">
 </p>
 
@@ -47,9 +47,9 @@ Just right-click your friend. Friends find the stones and items they need while 
 
 ### Visit the forest village
 
-This is where your friends live. Day and night follow the real time.
+This is where your friends live. Day and night follow the real time, and the scenery changes with spring, summer, autumn and winter. Sometimes it rains or snows.
 
-<p align="center"><img src="images/village.gif" width="640" alt="Forest village"></p>
+<p align="center"><img src="images/village.gif" width="640" alt="The forest village in spring, summer, autumn and winter"></p>
 
 ### Fill your Pokédex
 
@@ -95,12 +95,19 @@ Pokémon and forms marked <b>Soon</b> have no walking sprite yet in PMD Sprite C
 Pokémon sprites, Pokédex data and cries are not bundled with the app. They are downloaded at runtime from the sources listed below and cached on your computer. Small item icons are included in the app.
 </details>
 
+<details>
+<summary><b>Where does the village weather come from?</b></summary>
+<br>
+The app asks <a href="https://open-meteo.com">Open-Meteo</a> for the weather in the main city of your computer's time zone. It does not use location permission; only that city's approximate coordinates are sent. Turn off <b>Real weather</b> in Settings and no coordinates are sent; the app picks the weather itself.
+</details>
+
 ## Credits
 
 - Character sprites: [PMD Sprite Collab](https://github.com/PMDCollab/SpriteCollab) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)) — thanks to every sprite artist
 - Pokédex data and sprites: [PokéAPI](https://pokeapi.co)
 - Cries: [Pokémon Showdown](https://play.pokemonshowdown.com)
-- Forest village art: made with generative AI (PixelLab)
+- Forest village art: made with generative AI (PixelLab) and AI-built Blender 3D models
+- Weather: [Open-Meteo.com](https://open-meteo.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - Font: [Galmuri](https://github.com/quiple/galmuri) (SIL Open Font License 1.1)
 
 ## License / Notice

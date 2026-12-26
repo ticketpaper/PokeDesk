@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/macOS-14%2B-black?style=flat-square&logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Apple%20Silicon%20%7C%20Intel-universal-blue?style=flat-square" alt="Universal">
   <img src="https://img.shields.io/badge/Homebrew-cask-FBB040?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew">
-  <img src="https://img.shields.io/badge/version-1.2-brightgreen?style=flat-square" alt="Version 1.2">
+  <img src="https://img.shields.io/badge/version-1.2.2-brightgreen?style=flat-square" alt="Version 1.2.2">
   <img src="https://img.shields.io/badge/license-non--commercial-lightgrey?style=flat-square" alt="Non-commercial">
 </p>
 
@@ -47,9 +47,9 @@ macOS 14 (Sonoma) 以降、Apple SiliconとIntelの両方に対応していま�
 
 ### 森の村をのぞく
 
-友だちが暮らす場所です。実際の時刻に合わせて昼と夜が変わります。
+友だちが暮らす場所です。実際の時刻に合わせて昼と夜が変わり、春夏秋冬で景色も変わります。雨や雪が降ることもあります。
 
-<p align="center"><img src="images/village-ja.gif" width="640" alt="森の村"></p>
+<p align="center"><img src="images/village.gif" width="640" alt="森の村の春、夏、秋、冬"></p>
 
 ### 図鑑を埋める
 
@@ -95,12 +95,19 @@ PokéDeskは無料の個人プロジェクトのため、Appleの開発者署名
 ポケモンのスプライト、図鑑の情報、鳴き声はアプリに含まれていません。起動中に下記の提供元からダウンロードし、パソコンに保存します。小さな道具アイコンはアプリに含まれています。
 </details>
 
+<details>
+<summary><b>村の天気はどうやって決まりますか?</b></summary>
+<br>
+パソコンのタイムゾーンを代表する都市の天気を<a href="https://open-meteo.com">Open-Meteo</a>から取得します。位置情報の許可は使わず、その都市のおおよその座標だけを送ります。「せってい」で<b>ほんとうの てんき</b>をオフにすると座標は送らず、アプリが天気を決めます。
+</details>
+
 ## クレジット
 
 - キャラクタースプライト: [PMD Sprite Collab](https://github.com/PMDCollab/SpriteCollab) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)) — すべてのスプライト制作者の皆さんに感謝します。
 - 図鑑の情報・ドット絵: [PokéAPI](https://pokeapi.co)
 - 鳴き声: [Pokémon Showdown](https://play.pokemonshowdown.com)
-- 森の村の絵: 生成AI(PixelLab)で制作
+- 森の村の絵: 生成AI(PixelLab)と、AIが作ったBlenderの3Dモデルで制作
+- 天気: [Open-Meteo.com](https://open-meteo.com) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
 - フォント: [Galmuri](https://github.com/quiple/galmuri) (SIL Open Font License 1.1)
 
 ## ライセンス / 注意事項
